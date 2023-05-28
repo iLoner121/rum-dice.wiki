@@ -1,0 +1,1 @@
+[文档首页](https://github.com/iLoner121/RumDice/wiki/RumDice-Doc)
