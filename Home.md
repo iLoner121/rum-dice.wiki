@@ -1,1 +1,3 @@
-Welcome to the RumDice wiki!
+# 欢迎来到 RumDice 的文档中心！
+
+请浏览右方侧边栏或点击页脚跳转到文档导航页
