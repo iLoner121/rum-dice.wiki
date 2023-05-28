@@ -1,7 +1,6 @@
-Welcome to the RumDice wiki!
+欢迎来到 RumDice 的文档中心！
 
 # 文档首页
-
 * [文档首页](https://github.com/iLoner121/RumDice/wiki/RumDice-Doc)
 
 # 更新文档
