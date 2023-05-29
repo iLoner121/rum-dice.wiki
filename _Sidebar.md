@@ -3,5 +3,8 @@
 # 文档首页
 * [文档首页](https://github.com/iLoner121/RumDice/wiki/RumDice-Doc)
 
+# 使用文档
+* [开发者文档](https://github.com/iLoner121/RumDice/wiki/%E5%BC%80%E5%8F%91%E8%80%85%E6%96%87%E6%A1%A3)
+
 # 更新文档
 * [更新文档](https://github.com/iLoner121/RumDice/wiki/%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97)
