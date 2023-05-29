@@ -10,7 +10,8 @@
 
 # 文档内容
 ## 使用文档
-- [开发者文档](https://github.com/iLoner121/RumDice/wiki/%E5%BC%80%E5%8F%91%E8%80%85%E6%96%87%E6%A1%A3)
+* [开发者文档](https://github.com/iLoner121/RumDice/wiki/%E5%BC%80%E5%8F%91%E8%80%85%E6%96%87%E6%A1%A3)
+* * [插件开发文档](https://github.com/iLoner121/RumDice/wiki/%E6%8F%92%E4%BB%B6%E5%BC%80%E5%8F%91%E6%96%87%E6%A1%A3)
 ## 更新日志
 ### 最近更新
 #### v0.2.0
