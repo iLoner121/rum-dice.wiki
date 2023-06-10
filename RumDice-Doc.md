@@ -11,6 +11,7 @@
 # 文档内容
 ## 使用文档
 * [开发者文档](https://github.com/iLoner121/RumDice/wiki/%E5%BC%80%E5%8F%91%E8%80%85%E6%96%87%E6%A1%A3)
+* * [接口文档](https://github.com/iLoner121/RumDice/wiki/%E6%8E%A5%E5%8F%A3%E6%96%87%E6%A1%A3)
 * * [插件开发文档](https://github.com/iLoner121/RumDice/wiki/%E6%8F%92%E4%BB%B6%E5%BC%80%E5%8F%91%E6%96%87%E6%A1%A3)
 * * [项目结构](https://github.com/iLoner121/RumDice/wiki/%E9%A1%B9%E7%9B%AE%E7%BB%93%E6%9E%84)
 ## 更新日志
