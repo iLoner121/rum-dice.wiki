@@ -4,6 +4,8 @@
 * [文档首页](https://github.com/iLoner121/RumDice/wiki/RumDice-Doc)
 
 # 使用文档
+* [骰主文档](https://github.com/iLoner121/RumDice/wiki/%E9%AA%B0%E4%B8%BB%E6%96%87%E6%A1%A3)
+* * [自定义牌堆](https://github.com/iLoner121/RumDice/wiki/%E7%89%8C%E5%A0%86%E7%B3%BB%E7%BB%9F)
 * [开发者文档](https://github.com/iLoner121/RumDice/wiki/%E5%BC%80%E5%8F%91%E8%80%85%E6%96%87%E6%A1%A3)
 * * [接口文档](https://github.com/iLoner121/RumDice/wiki/%E6%8E%A5%E5%8F%A3%E6%96%87%E6%A1%A3)
 * * [插件开发文档](https://github.com/iLoner121/RumDice/wiki/%E6%8F%92%E4%BB%B6%E5%BC%80%E5%8F%91%E6%96%87%E6%A1%A3)
